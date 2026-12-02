@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/doms99999/gps-gives-up/rank.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 [![reward](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/doms99999/gps-gives-up/reward.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 
-One line, spoken by the navigation device itself at the moment it finally
-stops trying to place you:
+A single line in the navigation device's own flat voice — the exact moment
+it gives up on you, and quietly assigns the blame:
 
 > Destination unreachable. It was reachable. Then you drove.
 
